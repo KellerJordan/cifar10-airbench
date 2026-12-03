@@ -1,0 +1,62 @@
+{
+  "n": 200,
+  "first": 71001,
+  "last": 71200,
+  "correct": 1880026,
+  "num_predictions": 2000000,
+  "labels_sha256": "cec8a24a1e92aa2ecaa0bbd3dbfa86bf6cd8759fbd209a832824c8cf0afca9d5",
+  "unique_checkpoints": 200,
+  "unique_prediction_files": 200,
+  "accuracy_pct": {
+    "n": 200,
+    "mean": 94.0013,
+    "sample_sd": 0.12956560589583885,
+    "seed_mean_ci95": [
+      93.98323354957128,
+      94.01936645042872
+    ],
+    "median": 94.0,
+    "min": 93.66,
+    "max": 94.39
+  },
+  "scored_seconds": {
+    "n": 200,
+    "mean": 2.448346570775807,
+    "sample_sd": 0.007843039013916423,
+    "seed_mean_ci95": [
+      2.4472529481699024,
+      2.4494401933817116
+    ],
+    "median": 2.4491583449244505,
+    "min": 2.426501381158829,
+    "max": 2.4655077215433123
+  },
+  "individual_both": 105,
+  "individual_under_time": 200,
+  "fastest_individual_both": [
+    "v200_conf_lift_71006",
+    71006,
+    9400,
+    94.0,
+    2.426501381158829
+  ],
+  "mean_components_s": {
+    "whitening": 0.0009440307214856147,
+    "train": 2.3344267847442626,
+    "final_tta": 0.11297575531005859
+  },
+  "by_class_accuracy_pct": [
+    95.5295,
+    97.2745,
+    91.06400000000001,
+    87.318,
+    94.989,
+    90.012,
+    96.2375,
+    95.5125,
+    96.1815,
+    95.89450000000001
+  ],
+  "mean_gate_passed": true,
+  "context": "CI is conditional on the fixed CIFAR-10 test set, over independent training seeds; not over new images, hardware or recipe selection. No 2-million-independent-images inference."
+}

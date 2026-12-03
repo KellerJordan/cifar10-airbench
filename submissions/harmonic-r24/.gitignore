@@ -1,0 +1,6 @@
+/.venv/
+/replay/artifacts/
+/replay/cifar10/
+/replay/data.ok
+/replay/replay-out/
+__pycache__/
