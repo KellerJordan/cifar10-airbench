@@ -1,0 +1,4 @@
+# Preserve byte-exact upstream scripts and the original CSV line endings.
+replay/Target/airbench94_muon.py -text whitespace=-blank-at-eof
+replay/sprint/donor/cifar10_speedrun.py -text whitespace=-blank-at-eol
+verification200.csv -text whitespace=cr-at-eol

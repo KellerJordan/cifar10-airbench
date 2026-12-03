@@ -1,0 +1,17 @@
+{
+  "seed": 71001,
+  "comparison": "same A100, separate process; not counted in the 200-run result",
+  "test_examples": 10000,
+  "correct": 9379,
+  "training_replay_prediction_mismatches": 0,
+  "checkpoint_replay": {
+    "attempt": "v200_conf_lift_71001",
+    "n": 10000,
+    "correct": 9379,
+    "stored_correct": 9379,
+    "prediction_mismatches": 0,
+    "max_abs_score_delta": 0.0,
+    "checkpoint_sha256": "775414ec911b914fcf5c087937837f9ddd605fad89eb3f271a075c70e3bf726b",
+    "timed": false
+  }
+}

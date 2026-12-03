@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "experiment_id": "cosine_harmonic_reference",
+  "head": {
+    "family": "harmonic",
+    "distance": "cosine",
+    "exponent": 1,
+    "epsilon": 0.0001,
+    "norm_floor": 1E-8,
+    "stabilization": "offset",
+    "precision": "fp32",
+    "initialization": "baseline_global_std",
+    "softmax_scale": 1
+  },
+  "head_lr": "calibrated",
+  "calibration_role": "harmonic",
+  "training": {
+    "batch_size": 2000,
+    "epochs": 8,
+    "whiten_bias_epochs": 3,
+    "label_smoothing": 0.2,
+    "loss_reduction": "sum",
+    "head_decay": "baseline_shrinkage",
+    "head_warmup_steps": 0,
+    "compile_mode": "max-autotune"
+  },
+  "evaluation": {
+    "tta_level": 2,
+    "aggregation": "scores"
+  },
+  "diagnostics": {
+    "steps": 25,
+    "limits": {
+      "norm_floor": 1E-8,
+      "max_angle_radians": 0.35,
+      "max_update_to_norm_ratio": 0.75,
+      "max_feature_floor_fraction": 0.0,
+      "min_median_angle_radians": 0.00001
+    }
+  },
+  "resources": {
+    "trial_timeout_seconds": 120,
+    "compile_warmup_timeout_seconds": 1800,
+    "termination_grace_seconds": 10,
+    "min_gpu_memory_gib": 16,
+    "min_free_disk_gib": 10
+  }
+}
